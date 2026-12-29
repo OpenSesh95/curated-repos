@@ -4,6 +4,10 @@
 
 🎯 **TL;DR** — Nineteen projects across four themes: browser agents, sandboxing and confinement, orchestration and frameworks, and memory and evaluation. This is a reading list with opinions, not a dependency list. The same collection is filed as Lists on my profile, so it can be browsed either way.
 
+## Unified register
+
+This index is the public mirror of a single scored curation register (306 unique entries: this collection, a 56-repo website-building canon, and a 233-repo agent-infrastructure landscape watch, deduplicated). Every entry carries a lane (Curate/Study), a North Star score, and a verdict — adopt, study, watch, or retire. The register is the system of record; this README and the profile Lists are views of it.
+
 ## 🧭 How to read this list
 
 Each entry is one line: the project, then the specific design decision that earned its place. Inclusion means I have studied it in depth, not that I use it in production — several entries carry explicit cautions (licensing, telemetry, archived status) where those matter.
